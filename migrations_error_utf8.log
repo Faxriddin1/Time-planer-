@@ -1,0 +1,117 @@
+﻿.\venv\Scripts\python :
+ Traceback (most recent
+ call last):
+строка:1 знак:1
++ .\venv\Scripts\python
+ manage.py makemigratio
+ns > migrations_error.l
+og ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    m
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File "F:\Time Planer\
+manage.py", line 23, in
+ <module>
+    main()
+  File "F:\Time Planer\
+manage.py", line 19, in
+ main
+    execute_from_comman
+d_line(sys.argv)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+__init__.py", line 442,
+ in execute_from_comman
+d_line
+    utility.execute()
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+__init__.py", line 436,
+ in execute
+    self.fetch_command(
+subcommand).run_from_ar
+gv(self.argv)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+base.py", line 412, in 
+run_from_argv
+    self.execute(*args,
+ **cmd_options)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+base.py", line 453, in 
+execute
+    self.check()
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+base.py", line 485, in 
+check
+    all_issues = checks
+.run_checks(
+                 ^^^^^^
+^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\checks\regi
+stry.py", line 88, in r
+un_checks
+    new_errors = check(
+app_configs=app_configs
+, databases=databases)
+                 ^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\checks\cach
+es.py", line 17, in che
+ck_default_cache_is_con
+figured
+    if DEFAULT_CACHE_AL
+IAS not in settings.CAC
+HES:
+                       
+           ^^^^^^^^^^^^
+^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\conf\__init__.py
+", line 102, in __getat
+tr__
+    self._setup(name)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\conf\__init__.py
+", line 89, in _setup
+    self._wrapped = Set
+tings(settings_module)
+                    ^^^
+^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\conf\__init__.py
+", line 234, in __init_
+_
+    raise ImproperlyCon
+figured(
+django.core.exceptions.
+ImproperlyConfigured: T
+he ALLOWED_HOSTS settin
+g must be a list or a t
+uple.

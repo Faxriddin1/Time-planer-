@@ -1,0 +1,281 @@
+﻿Performing system checks...
+
+System check identified no issues (0 silenced).
+.\venv\Scripts\python :
+ Traceback (most recent
+ call last):
+строка:1 знак:1
++ .\venv\Scripts\python
+ manage.py runserver --
+noreload > run_error.lo
+g  ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    m
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\servers\bas
+ehttp.py", line 48, in 
+get_internal_wsgi_appli
+cation
+    return import_strin
+g(app_path)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\utils\module_loa
+ding.py", line 30, in i
+mport_string
+    return cached_impor
+t(module_path, class_na
+me)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\utils\module_loa
+ding.py", line 15, in c
+ached_import
+    module = import_mod
+ule(module_path)
+             ^^^^^^^^^^
+^^^^^^^^^^^^^^^^
+  File "C:\Users\f.muta
+lov\AppData\Local\Progr
+ams\Python\Python312\Li
+b\importlib\__init__.py
+", line 90, in import_m
+odule
+    return _bootstrap._
+gcd_import(name[level:]
+, package, level)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "<frozen importl
+ib._bootstrap>", line 1
+387, in _gcd_import
+  File "<frozen importl
+ib._bootstrap>", line 1
+360, in _find_and_load
+  File "<frozen importl
+ib._bootstrap>", line 1
+331, in _find_and_load_
+unlocked
+  File "<frozen importl
+ib._bootstrap>", line 9
+35, in _load_unlocked
+  File "<frozen importl
+ib._bootstrap_external>
+", line 999, in exec_mo
+dule
+  File "<frozen importl
+ib._bootstrap>", line 4
+88, in _call_with_frame
+s_removed
+  File "F:\Time Planer\
+config\wsgi.py", line 1
+6, in <module>
+    application = get_w
+sgi_application()
+                  ^^^^^
+^^^^^^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\wsgi.py", l
+ine 13, in get_wsgi_app
+lication
+    return WSGIHandler(
+)
+           ^^^^^^^^^^^^
+^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\handlers\ws
+gi.py", line 128, in __
+init__
+    self.load_middlewar
+e()
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\handlers\ba
+se.py", line 40, in loa
+d_middleware
+    middleware = import
+_string(middleware_path
+)
+                 ^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\utils\module_loa
+ding.py", line 30, in i
+mport_string
+    return cached_impor
+t(module_path, class_na
+me)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\utils\module_loa
+ding.py", line 15, in c
+ached_import
+    module = import_mod
+ule(module_path)
+             ^^^^^^^^^^
+^^^^^^^^^^^^^^^^
+  File "C:\Users\f.muta
+lov\AppData\Local\Progr
+ams\Python\Python312\Li
+b\importlib\__init__.py
+", line 90, in import_m
+odule
+    return _bootstrap._
+gcd_import(name[level:]
+, package, level)
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^
+  File "<frozen importl
+ib._bootstrap>", line 1
+387, in _gcd_import
+  File "<frozen importl
+ib._bootstrap>", line 1
+360, in _find_and_load
+  File "<frozen importl
+ib._bootstrap>", line 1
+324, in _find_and_load_
+unlocked
+ModuleNotFoundError: No
+ module named 'allauth.
+account.middleware'
+
+The above exception was
+ the direct cause of th
+e following exception:
+
+Traceback (most recent 
+call last):
+  File "F:\Time Planer\
+manage.py", line 23, in
+ <module>
+    main()
+  File "F:\Time Planer\
+manage.py", line 19, in
+ main
+    execute_from_comman
+d_line(sys.argv)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+__init__.py", line 442,
+ in execute_from_comman
+d_line
+    utility.execute()
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+__init__.py", line 436,
+ in execute
+    self.fetch_command(
+subcommand).run_from_ar
+gv(self.argv)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+base.py", line 412, in 
+run_from_argv
+    self.execute(*args,
+ **cmd_options)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+commands\runserver.py",
+ line 74, in execute
+    super().execute(*ar
+gs, **options)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+base.py", line 458, in 
+execute
+    output = self.handl
+e(*args, **options)
+             ^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+commands\runserver.py",
+ line 111, in handle
+    self.run(**options)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+commands\runserver.py",
+ line 120, in run
+    self.inner_run(None
+, **options)
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+commands\runserver.py",
+ line 139, in inner_run
+    handler = self.get_
+handler(*args, **option
+s)
+              ^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\contrib\staticfi
+les\management\commands
+\runserver.py", line 31
+, in get_handler
+    handler = super().g
+et_handler(*args, **opt
+ions)
+              ^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\management\
+commands\runserver.py",
+ line 78, in get_handle
+r
+    return get_internal
+_wsgi_application()
+           ^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+  File "F:\Time Planer\
+venv\Lib\site-packages\
+django\core\servers\bas
+ehttp.py", line 50, in 
+get_internal_wsgi_appli
+cation
+    raise ImproperlyCon
+figured(
+django.core.exceptions.
+ImproperlyConfigured: W
+SGI application 'config
+.wsgi.application' coul
+d not be loaded; Error 
+importing module.

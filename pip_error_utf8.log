@@ -1,0 +1,165 @@
+﻿Collecting Django==4.2.0
+  Using cached Django-4.2-py3-none-any.whl.metadata (4.1 kB)
+Collecting djangorestframework==3.14.0
+  Using cached djangorestframework-3.14.0-py3-none-any.whl.metadata (10 kB)
+Collecting djangorestframework-simplejwt==5.2.2
+  Using cached djangorestframework_simplejwt-5.2.2-py3-none-any.whl.metadata (4.1 kB)
+Collecting django-allauth==0.52.0
+  Using cached django-allauth-0.52.0.tar.gz (728 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting django-cors-headers==4.0.0
+  Using cached django_cors_headers-4.0.0-py3-none-any.whl.metadata (16 kB)
+Collecting python-decouple==3.8
+  Using cached python_decouple-3.8-py3-none-any.whl.metadata (14 kB)
+Collecting psycopg2-binary==2.9.6
+  Using cached psycopg2-binary-2.9.6.tar.gz (384 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'error'
+.\venv\Scripts\python.e
+xe :   error: subproces
+s-exited-with-error
+строка:1 знак:1
++ .\venv\Scripts\python
+.exe -m pip install Dja
+ngo==4.2.0 djangorestfr
+am ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (  error: subp   
+ rocess-exited-with    
+-error:String) [],     
+RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  
+  Getting requirements 
+to build wheel did not 
+run successfully.
+  exit code: 1
+  
+  [34 lines of output]
+  C:\Users\f.mutalov\Ap
+pData\Local\Temp\pip-bu
+ild-env-xm3musgw\overla
+y\Lib\site-packages\set
+uptools\dist.py:765: Se
+tuptoolsDeprecationWarn
+ing: License classifier
+s are deprecated.
+  !!
+  
+          *************
+***********************
+***********************
+*********************
+          Please consid
+er removing the followi
+ng classifiers in favor
+ of a SPDX license expr
+ession:
+  
+          License :: OS
+I Approved :: GNU Libra
+ry or Lesser General Pu
+blic License (LGPL)
+  
+          See https://p
+ackaging.python.org/en/
+latest/guides/writing-p
+yproject-toml/#license 
+for details.
+          *************
+***********************
+***********************
+*********************
+  
+  !!
+    self._finalize_lice
+nse_expression()
+  running egg_info
+  writing psycopg2_bina
+ry.egg-info\PKG-INFO
+  writing dependency_li
+nks to psycopg2_binary.
+egg-info\dependency_lin
+ks.txt
+  writing top-level nam
+es to psycopg2_binary.e
+gg-info\top_level.txt
+  
+  Error: pg_config exec
+utable not found.
+  
+  pg_config is required
+ to build psycopg2 from
+ source.  Please add th
+e directory
+  containing pg_config 
+to the $PATH or specify
+ the full executable pa
+th with the
+  option:
+  
+      python setup.py b
+uild_ext --pg-config /p
+ath/to/pg_config build 
+...
+  
+  or with the pg_config
+ option in 'setup.cfg'.
+  
+  If you prefer to avoi
+d building psycopg2 fro
+m source, please instal
+l the PyPI
+  'psycopg2-binary' pac
+kage instead.
+  
+  For further informati
+on please check the 'do
+c/src/install.rst' file
+ (also at
+  <https://www.psycopg.
+org/docs/install.html>)
+.
+  
+  [end of output]
+  
+  note: This error orig
+inates from a subproces
+s, and is likely not a 
+problem with pip.
+
+[notice] A new release 
+of pip is available: 25
+.0.1 -> 26.0.1
+[notice] To update, run
+: python.exe -m pip ins
+tall --upgrade pip
+error: subprocess-exite
+d-with-error
+
+Getting requirements to
+ build wheel did not ru
+n successfully.
+exit code: 1
+
+See above for output.
+
+note: This error origin
+ates from a subprocess,
+ and is likely not a pr
+oblem with pip.
